@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Daily Tasks</title>
+<style>
+body{margin:0;background:#f1f5f9;font-family:Arial}
+header{background:#4f46e5;color:#fff;text-align:center;padding:20px}
+main{max-width:800px;margin:auto;padding:15px}
+.add-task,.task-list{background:#fff;padding:15px;border-radius:10px;margin-bottom:15px}
+form{display:flex;gap:10px;flex-wrap:wrap}
+.form-group{flex:1;display:flex;flex-direction:column}
+input,select{padding:10px;border:1px solid #ccc;border-radius:8px}
+.btn-add{background:#4f46e5;color:#fff;border:0;padding:11px 20px;border-radius:8px}
+.filter-btn{padding:8px 16px;border:1px solid #4f46e5;background:#fff;color:#4f46e5;border-radius:20px}
+.filter-btn.active{background:#4f46e5;color:#fff}
+.task{display:flex;gap:10px;align-items:center;list-style:none;padding:10px;border:1px solid #ddd;border-radius:10px;margin-bottom:10px}
+.task-title{flex:1;font-weight:bold}
+.high{background:#dc2626;color:#fff;padding:4px 10px;border-radius:20px}
+.medium{background:#f59e0b;color:#fff;padding:4px 10px;border-radius:20px}
+.low{background:#16a34a;color:#fff;padding:4px 10px;border-radius:20px}
+.edit{background:#0ea5e9;color:#fff;border:0;padding:6px 10px;border-radius:6px}
+.delete{background:#dc2626;color:#fff;border:0;padding:6px 10px;border-radius:6px}
+.completed{text-decoration:line-through;color:grey}
+@media (max-width:600px){form{flex-direction:column}.task{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><h1>✅ My Daily Tasks</h1><p>Organize your day, one task at a time.</p></header>
+<main>
+<section class="add-task"><h2>Add New Task</h2>
+<form>
+<div class="form-group"><label>Task Title</label><input type="text" placeholder="e.g. Complete FSD404 Exercise"></div>
+<div class="form-group"><label>Due Date</label><input type="date"></div>
+<div class="form-group"><label>Priority</label><select><option>Low</option><option selected>Medium</option><option>High</option></select></div>
+<button class="btn-add">Add Task</button>
+</form></section>
+<section><button class="filter-btn active">All</button> <button class="filter-btn">Active</button> <button class="filter-btn">Completed</button></section><br>
+<section class="task-list"><h2>Your Tasks</h2><ul>
+<li class="task"><input type="checkbox"><span class="task-title">Complete FSD404 Exercise 1</span><span class="high">High</span><span>02-01-2027</span><button class="edit">Edit</button><button class="delete">Delete</button></li>
+<li class="task"><input type="checkbox"><span class="task-title">Watch HTML & CSS Tutorial</span><span class="medium">Medium</span><span>03-01-2027</span><button class="edit">Edit</button><button class="delete">Delete</button></li>
+<li class="task"><input type="checkbox" checked><span class="task-title completed">Install VS Code</span><span class="low">Low</span><span>01-01-2027</span><button class="edit">Edit</button><button class="delete">Delete</button></li>
+<li class="task"><input type="checkbox"><span class="task-title">Practice Git Commands</span><span class="high">High</span><span>04-01-2027</span><button class="edit">Edit</button><button class="delete">Delete</button></li>
+<li class="task"><input type="checkbox" checked><span class="task-title completed">Create GitHub Account</span><span class="medium">Medium</span><span>01-01-2027</span><button class="edit">Edit</button><button class="delete">Delete</button></li>
+</ul></section>
+</main>
+<footer style="text-align:center;color:grey"><p>My Daily Tasks © 2026 | DigiSkills 3.0 - FSD404</p></footer>
+</body>
+</html>
